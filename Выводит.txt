@@ -1,0 +1,32 @@
+Вывод сообщений:
+index.js:20 Сообщение 1:
+importantMessage.js:22 ВАЖНОЕ СООБЩЕНИЕ:
+importantMessage.js:23 Текст: Первое важное сообщение
+importantMessage.js:24 Время: 15.01.2024, 10:00:00
+importantMessage.js:25 Прочитано: false
+importantMessage.js:26 Приоритет: 5
+importantMessage.js:27 ---
+index.js:20 Сообщение 2:
+importantMessage.js:22 ВАЖНОЕ СООБЩЕНИЕ:
+importantMessage.js:23 Текст: Второе сообщение с более низким приоритетом
+importantMessage.js:24 Время: 15.01.2024, 11:30:00
+importantMessage.js:25 Прочитано: true
+importantMessage.js:26 Приоритет: 2
+importantMessage.js:27 ---
+index.js:24 
+Демонстрация методов:
+importantMessage.js:37 Создана ссылка на важное сообщение
+index.js:27 Копия создана: true
+index.js:30 Клон создан: false
+importantMessage.js:22 ВАЖНОЕ СООБЩЕНИЕ:
+importantMessage.js:23 Текст: Первое важное сообщение
+importantMessage.js:24 Время: 15.01.2024, 10:00:00
+importantMessage.js:25 Прочитано: false
+importantMessage.js:26 Приоритет: 5
+importantMessage.js:27 ---
+index.js:33 
+Проверка геттеров/сеттеров:
+index.js:34 Текст первого сообщения: Первое важное сообщение
+index.js:36 После изменения: Измененный текст
+index.js:38 Приоритет второго сообщения: 2
+index.js:40 После изменения: 3
